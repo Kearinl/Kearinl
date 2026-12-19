@@ -1,6 +1,6 @@
 ### Hi, I'm Kearin L 👋 — Unity C# Systems & Game AI Developer
 
-I build lightweight offline game AI, custom Unity Editor tooling, and runtime build protection systems at **[Happy Dayz Games](https://happydayzgames.com)**.
+I build lightweight offline game AI, custom Unity Editor tooling, and runtime build protection systems.
 
 #### Featured Engineering Work
 * **[Unity-Oscillatory-Adaptive-AI](https://github.com)** — Lightweight oscillatory phase dynamics & threshold resets for Unity 6 ML-Agents (`15,100+` episodes across 5 seeds, 3D raycast tests, and Sparse Autoencoder interpretability).
